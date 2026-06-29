@@ -4,12 +4,12 @@ A modern web application for managing products with Google authentication.
 
 ## Features
 
-- 🔐 Google OAuth authentication
-- ➕ Add products with name, price, product ID, and quantity
-- 📊 View all products in a table
-- 🔍 Search products by Product ID
-- 🗑️ Remove products from the list
-- 💾 Products are saved per user and sync across devices (with MongoDB)
+-  Google OAuth authentication
+-  Add products with name, price, product ID, and quantity
+-  View all products in a table
+-  Search products by Product ID
+-  Remove products from the list
+-  Products are saved per user and sync across devices (with MongoDB)
 
 ## Getting Started
 
@@ -69,7 +69,7 @@ npm run dev
 
 ### Deploy to Vercel (Recommended)
 
-1. **Push your code to GitHub** (already done ✅)
+1. **Push your code to GitHub** (already done)
 
 2. **Import your project to Vercel:**
    - Go to [vercel.com](https://vercel.com)
@@ -132,7 +132,7 @@ Quick setup:
 
 Your user data is **100% safe** when you update the website code, as long as Firebase is configured:
 
-✅ **With Firebase Configured:**
+ **With Firebase Configured:**
 - **All user data persists permanently** across code updates, deployments, and server restarts
 - Data is stored in Firebase Firestore cloud database (separate from your code)
 - Each user's data is tied to their Google account email (`gmail` as unique key)
@@ -140,14 +140,14 @@ Your user data is **100% safe** when you update the website code, as long as Fir
 - Data syncs across all devices (phone, laptop, tablet, etc.)
 - Uses Firestore `set` with merge - never overwrites unless explicitly updating
 
-❌ **Without Firebase:**
+ **Without Firebase:**
 - Data is stored in-memory only and will be **LOST** on:
   - Code deployments
   - Server restarts
   - Vercel function cold starts
 - Data does NOT sync across devices
 
-**🔒 How Data Persistence Works:**
+** How Data Persistence Works:**
 
 1. **Data Storage**: All product data is stored in Firestore `users` collection with `gmail` as the unique key
 2. **Load on Login**: When a user signs in, the app fetches their data from Firestore (always the latest saved version)
@@ -159,7 +159,7 @@ Your user data is **100% safe** when you update the website code, as long as Fir
 1. Set up Firebase Firestore (free tier available)
 2. Add Firebase environment variables to Vercel (see FIREBASE_SETUP.md)
 3. Redeploy once to activate Firebase
-4. ✅ All existing and future user data will now survive all code updates
+4. All existing and future user data will now survive all code updates
 
 **Note:** Without MongoDB, data won't sync across devices. With MongoDB, your products will be available on all devices when you sign in with the same Google account.
 
